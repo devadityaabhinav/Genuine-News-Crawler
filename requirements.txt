@@ -1,0 +1,5 @@
+# Genuine News Crawler dependencies
+feedparser
+numpy
+requests
+sentence-transformers
