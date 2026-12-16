@@ -406,8 +406,7 @@ genuine-news-crawler/
 ├── genuine_news_crawler.py
 ├── README.md
 ├── requirements.txt
-├── .gitignore
-└── genuine_news.json       # generated output; usually not committed
+└── genuine_news.json       # generated output; 
 ```
 
 The current project may use a different layout. Update this section to
@@ -436,17 +435,6 @@ not as an authority on truth. Readers should open the original articles,
 inspect their evidence, and consult reliable independent sources before
 making decisions based on a story.
 
-## Author
 
-**Aditya Abhinav**
 
-Add your GitHub profile and repository links here before publishing:
 
--   GitHub: `https://github.com/devadityaabhinav`
--   Project repository: `<add-your-repository-url>`
-
-## License
-
-Choose and add a license before making the repository public. If you
-have not selected one, do not imply that the project is already licensed
-for reuse.
