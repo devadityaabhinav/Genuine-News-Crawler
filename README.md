@@ -203,8 +203,8 @@ It is recommended to use a virtual environment.
 ### Linux / macOS
 
 ``` bash
-git clone <your-repository-url>
-cd <your-project-directory>
+git clone https://github.com/devadityaabhinav/Genuine-News-Crawler
+cd Genuine-News-Crawler
 
 python3 -m venv .venv
 source .venv/bin/activate
@@ -216,8 +216,8 @@ python -m pip install requests feedparser numpy sentence-transformers
 ### Windows (PowerShell)
 
 ``` powershell
-git clone <your-repository-url>
-cd <your-project-directory>
+git clone https://github.com/devadityaabhinav/Genuine-News-Crawler
+cd Genuine-News-Crawler
 
 py -m venv .venv
 .venv\Scripts\Activate.ps1
