@@ -1,56 +1,201 @@
 {
-  "generated": "2026-12-14T09:29:56.203962+00:00",
+  "generated": "2026-12-15T16:55:40.001316+00:00",
   "items": [
     {
-      "score": 0.76,
-      "title": "Microsoft Azure outage affects hundreds of IndiGo flights in India | Explained",
-      "source": "The Hindu",
-      "also_reported_by": [
-        "BBC",
-        "Indian Express"
-      ],
-      "link": "https://www.thehindu.com/sci-tech/technology/microsoft-azure-outage-affects-hundreds-of-indigo-flights-in-india-explained/article71812890.ece",
-      "published": "Mon, 14 Dec 2026 13:53:14 +0530"
-    },
-    {
-      "score": 0.62,
-      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
       "source": "BBC",
+      "trust": 0.9,
+      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 15 Dec 2026 15:28:02 GMT",
+      "corroboration": 1.0,
       "also_reported_by": [
+        "Al Jazeera",
+        "NDTV",
         "The Guardian"
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 14 Dec 2026 05:33:36 GMT"
+      "clickbait_penalty": 0.0,
+      "credibility_score": 0.95
     },
     {
-      "score": 0.62,
-      "title": "Burnham will call out Putin if he joins G20 via video",
       "source": "BBC",
+      "trust": 0.9,
+      "title": "Massive search operation after mine explosion in West Bengal",
+      "summary": "More than 50 miners became trapped after a blast inside a coal mine in India's West Bengal state on Sunday evening.",
+      "link": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 15 Dec 2026 11:15:07 GMT",
+      "corroboration": 1.0,
       "also_reported_by": [
-        "The Guardian"
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 14 Dec 2026 09:15:49 GMT"
-    },
-    {
-      "score": 0.62,
-      "title": "Race to find survivors as dozens feared trapped in India coal mine",
-      "source": "BBC",
-      "also_reported_by": [
-        "Al Jazeera"
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 14 Dec 2026 06:57:45 GMT"
-    },
-    {
-      "score": 0.62,
-      "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
-      "source": "BBC",
-      "also_reported_by": [
+        "NDTV",
+        "The Guardian",
         "The Hindu"
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 14 Dec 2026 07:54:07 GMT"
+      "clickbait_penalty": 0.0,
+      "credibility_score": 0.95
+    },
+    {
+      "source": "The Guardian",
+      "trust": 0.85,
+      "title": "Russia and Ukraine to exchange more than 3,400 prisoners over two days",
+      "summary": "Prisoner swap expected to be largest since Russia’s full-scale invasion, the only concrete outcome so far from talks Russia and Ukraine have begun what is expected to be the largest prisoner exchange since the start of Moscow’s full-scale invasion, allowing more than 3,400 prisoners to return home. ",
+      "link": "https://www.theguardian.com/world/2026/dec/15/russia-ukraine-prisoner-exchange",
+      "published": "Tue, 15 Dec 2026 13:55:35 GMT",
+      "corroboration": 1.0,
+      "also_reported_by": [
+        "Al Jazeera",
+        "BBC",
+        "NDTV"
+      ],
+      "clickbait_penalty": 0.0,
+      "credibility_score": 0.925
+    },
+    {
+      "source": "Al Jazeera",
+      "trust": 0.8,
+      "title": "Russia and Ukraine conduct largest prisoner swap of war",
+      "summary": "The exchange of 500 prisoners from each side was mediated by the US and the United Arab Emirates.",
+      "link": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss",
+      "published": "Tue, 15 Dec 2026 16:18:17 +0000",
+      "corroboration": 1.0,
+      "also_reported_by": [
+        "BBC",
+        "NDTV",
+        "The Guardian"
+      ],
+      "clickbait_penalty": 0.0,
+      "credibility_score": 0.9
+    },
+    {
+      "source": "BBC",
+      "trust": 0.9,
+      "title": "Hope and anguish as Indian miners remain trapped since Sunday",
+      "summary": "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday.",
+      "link": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 15 Dec 2026 07:53:41 GMT",
+      "corroboration": 0.667,
+      "also_reported_by": [
+        "NDTV",
+        "The Guardian"
+      ],
+      "clickbait_penalty": 0.0,
+      "credibility_score": 0.783
+    },
+    {
+      "source": "BBC",
+      "trust": 0.9,
+      "title": "Three people injured after planes clip tails at JFK airport in New York",
+      "summary": "Authorities say three people received minor injuries and that the airport is running as normal.",
+      "link": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 15 Dec 2026 12:51:18 GMT",
+      "corroboration": 0.667,
+      "also_reported_by": [
+        "Al Jazeera",
+        "NDTV"
+      ],
+      "clickbait_penalty": 0.0,
+      "credibility_score": 0.783
+    },
+    {
+      "source": "The Guardian",
+      "trust": 0.85,
+      "title": "Teams race to rescue at least 50 trapped miners after India coalmine blast",
+      "summary": "Rescuers are navigating deep tunnels filled with toxic gas as relatives of missing miners clash with police Dangerously high levels of toxic gases ⁠and difficulties reaching miners trapped deep in a coalmine in eastern India have complicated rescue efforts, more than 40 hours after an explosion cut ",
+      "link": "https://www.theguardian.com/world/2026/dec/15/india-coalmine-explosion-miners-trapped-chinakuri-mine",
+      "published": "Tue, 15 Dec 2026 14:29:54 GMT",
+      "corroboration": 0.667,
+      "also_reported_by": [
+        "BBC",
+        "NDTV"
+      ],
+      "clickbait_penalty": 0.0,
+      "credibility_score": 0.758
+    },
+    {
+      "source": "Al Jazeera",
+      "trust": 0.8,
+      "title": "Planes collide at JFK Airport, injuring three",
+      "summary": "At least three people were injured after the tails of two aircraft collided at the JFK International Airport.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/planes-collide-at-jfk-airport-injuring-three?traffic_source=rss",
+      "published": "Tue, 15 Dec 2026 16:06:23 +0000",
+      "corroboration": 0.667,
+      "also_reported_by": [
+        "BBC",
+        "NDTV"
+      ],
+      "clickbait_penalty": 0.0,
+      "credibility_score": 0.733
+    },
+    {
+      "source": "NDTV",
+      "trust": 0.75,
+      "title": "57 Workers Trapped In Bengal Mine For 40 Hours. Rescuers Take New Route",
+      "summary": "Rescuers are racing against time to reach the miners trapped underground",
+      "link": "https://www.ndtv.com/india-news/57-workers-trapped-in-bengal-mine-for-40-hours-rescuers-take-new-route-12468608#publisher=newsstand",
+      "published": "Tue, 15 Dec 2026 20:57:29 +0530",
+      "corroboration": 0.667,
+      "also_reported_by": [
+        "BBC",
+        "The Guardian"
+      ],
+      "clickbait_penalty": 0.0,
+      "credibility_score": 0.708
+    },
+    {
+      "source": "NDTV",
+      "trust": 0.75,
+      "title": "3 Injured After 2 Planes Carrying 300 Collide At New York's JFK Airport",
+      "summary": "Delta Air Lines",
+      "link": "https://www.ndtv.com/world-news/3-injured-after-2-planes-carrying-300-collide-at-new-yorks-jfk-airport-12468054#publisher=newsstand",
+      "published": "Tue, 15 Dec 2026 19:05:38 +0530",
+      "corroboration": 0.667,
+      "also_reported_by": [
+        "Al Jazeera",
+        "BBC"
+      ],
+      "clickbait_penalty": 0.0,
+      "credibility_score": 0.708
+    },
+    {
+      "source": "BBC",
+      "trust": 0.9,
+      "title": "Venezuela pardons more than 1,000 people detained over political protests",
+      "summary": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
+      "link": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 15 Dec 2026 11:21:45 GMT",
+      "corroboration": 0.333,
+      "also_reported_by": [
+        "The Guardian"
+      ],
+      "clickbait_penalty": 0.0,
+      "credibility_score": 0.617
+    },
+    {
+      "source": "BBC",
+      "trust": 0.9,
+      "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+      "summary": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
+      "link": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 15 Dec 2026 04:14:31 GMT",
+      "corroboration": 0.333,
+      "also_reported_by": [
+        "The Guardian"
+      ],
+      "clickbait_penalty": 0.0,
+      "credibility_score": 0.617
+    },
+    {
+      "source": "BBC",
+      "trust": 0.9,
+      "title": "'Some of them I do not like': Trump on G20 leaders",
+      "summary": "Donald Trump hosted a banquet at Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.",
+      "link": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 15 Dec 2026 07:42:28 GMT",
+      "corroboration": 0.333,
+      "also_reported_by": [
+        "NDTV"
+      ],
+      "clickbait_penalty": 0.0,
+      "credibility_score": 0.617
     }
   ]
 }
